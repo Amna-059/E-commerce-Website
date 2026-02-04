@@ -1,0 +1,168 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.hero-unique {
+  min-height: 90vh;
+  background: url("https://images.unsplash.com/photo-1521334884684-d80222895322")
+    center/cover no-repeat;
+  position: relative;
+}
+
+.hero-unique::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgb(173 198 237 / 25%);
+}
+
+.hero-card {
+  position: relative;
+  max-width: 600px;
+  padding: 50px 40px;
+  background: rgb(5 6 6 / 19%);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  color: white;
+  animation: scaleFade 1.3s ease;
+}
+
+.hero-card h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+.hero-card p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+}
+
+@keyframes scaleFade {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-card {
+    padding: 35px 25px;
+  }
+
+  .hero-card h1 {
+    font-size: 2rem;
+  }
+}
+
+.product-card {
+  border: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn-custom {
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  transform: translateY(-3px);
+}
+
+.section-animate {
+  animation: slideUp 1.5s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-img-wrapper {
+  max-height: 484px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.product-img {
+  width: auto;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-img:hover {
+  transform: scale(1.05);
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.product-title {
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+.product-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.product-price {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #111;
+}
+
+.btn-custom {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.btn-custom:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .product-img-wrapper {
+    max-height: 300px;
+    margin-bottom: 20px;
+  }
+
+  .product-title {
+    font-size: 1.6rem;
+  }
+
+  .product-desc {
+    font-size: 0.95rem;
+  }
+
+  .product-price {
+    font-size: 1.3rem;
+  }
+}
